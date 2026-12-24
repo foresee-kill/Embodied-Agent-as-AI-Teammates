@@ -1,0 +1,328 @@
+{
+  "result": "Tie",
+  "realtime": true,
+  "game_loop": 2014,
+  "game_seconds": 89.91071428571429,
+  "wall_seconds": 140.10074488993268,
+  "steps": 503,
+  "steps_while_inflight": 136,
+  "max_on_step_ms": 148.1379009783268,
+  "economy": {
+    "game_time": "01:29",
+    "worker_supply": 18,
+    "mineral": 40,
+    "gas": 0,
+    "supply_left": 2,
+    "supply_cap": 23,
+    "supply_used": 21,
+    "army_supply": 2,
+    "visible_workers": 18,
+    "pending_workers": 1,
+    "ready_army_supply": 0,
+    "needs_supply": false,
+    "needs_power": false
+  },
+  "api": {
+    "requests": 45,
+    "responses": 45,
+    "input_tokens": 140011,
+    "output_tokens": 352
+  },
+  "actions": {
+    "decisions_executed": 44,
+    "orders_submitted": 19,
+    "invalidated_before_execution": 1,
+    "plan_changed_discards": 1
+  },
+  "macro_contract": "macro-v2.2.1",
+  "production_orders_unresolved": [
+    {
+      "request_id": 41,
+      "action_id": 0,
+      "kind": "PROBE",
+      "order_type": "production",
+      "producer_tag": 4347396097,
+      "ability_id": 1006,
+      "producer_tags": [
+        4347396097
+      ],
+      "target_tag": null,
+      "position": null,
+      "submitted_at": 81.33928571428572,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 42,
+      "action_id": 19,
+      "kind": "PYLON",
+      "order_type": "production",
+      "producer_tag": 4349755393,
+      "ability_id": 881,
+      "producer_tags": [
+        4349755393
+      ],
+      "target_tag": null,
+      "position": [
+        42.70700331949906,
+        116.79794095739491
+      ],
+      "submitted_at": 82.23214285714286,
+      "phase": "started",
+      "unit_tag": 4360241153
+    },
+    {
+      "request_id": 44,
+      "action_id": 23,
+      "kind": "CYBERNETICSCORE",
+      "order_type": "production",
+      "producer_tag": 4349755393,
+      "ability_id": 894,
+      "producer_tags": [
+        4349755393
+      ],
+      "target_tag": null,
+      "position": [
+        45.0,
+        117.0
+      ],
+      "submitted_at": 88.30357142857143,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 45,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4357095425,
+      "ability_id": 916,
+      "producer_tags": [
+        4357095425
+      ],
+      "target_tag": null,
+      "position": null,
+      "submitted_at": 89.375,
+      "phase": "accepted",
+      "unit_tag": null
+    }
+  ],
+  "latency_median_ms": 618.0053650168702,
+  "latency_max_ms": 1089.003297034651,
+  "note": "Submitted commands are not proof of completed production. Check heartbeat observations/replay.",
+  "planner": {
+    "backend": "openai_responses",
+    "model": "gpt-6-astra",
+    "plan_mode": "constrained",
+    "army_command_guard": {
+      "enabled": false,
+      "hold_game_seconds": 20.0,
+      "attack_hold_remaining_seconds": 0.0,
+      "reengage_remaining_seconds": 0.0,
+      "blocked_actions": {},
+      "retreat_action_65_exempt": true
+    },
+    "army_command_guard_blocks": {},
+    "stats": {
+      "triggers": 4,
+      "requests": 2,
+      "responses": 2,
+      "input_tokens": 20892,
+      "output_tokens": 918,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "accepted": 2
+    },
+    "steps_while_inflight": 137,
+    "latency_median_ms": 12566.790224518627,
+    "latency_max_ms": 13723.057641997002,
+    "policy_blocks": {
+      "plan_spending_not_allowed": 128,
+      "plan_goal_target_reached": 183
+    },
+    "last_plan": {
+      "plan_id": 2,
+      "accepted_game_seconds": 55.44642857142858,
+      "observation_game_seconds": 44.19642857142858,
+      "expires_game_seconds": 235.44642857142858,
+      "goal_counts_at_observation": {
+        "0": 15,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1,
+        "23": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "34": 0
+      },
+      "allowed_spending_actions": [
+        0,
+        1,
+        2,
+        3,
+        19,
+        20,
+        21,
+        22,
+        23,
+        34
+      ],
+      "army_posture": "defend",
+      "army_target_id": null,
+      "attack_min_army": 16,
+      "base_target": 2,
+      "goals": [
+        {
+          "action_id": 0,
+          "target": 35
+        },
+        {
+          "action_id": 19,
+          "target": 5
+        },
+        {
+          "action_id": 20,
+          "target": 1
+        },
+        {
+          "action_id": 21,
+          "target": 2
+        },
+        {
+          "action_id": 22,
+          "target": 2
+        },
+        {
+          "action_id": 23,
+          "target": 1
+        },
+        {
+          "action_id": 1,
+          "target": 2
+        },
+        {
+          "action_id": 2,
+          "target": 4
+        },
+        {
+          "action_id": 3,
+          "target": 4
+        },
+        {
+          "action_id": 34,
+          "target": 1
+        }
+      ],
+      "guidance": "Continue Probes and Nexus Chronoboost. Gateway and Assimilator are already pending; do not duplicate them. Build Cybernetics Core as soon as Gateway completes, before the expansion reserve activates. Save for the natural at 19 workers unless the scout reveals a rush. Limit workers to current saturation until the natural is underway, then grow toward 35 as mining capacity becomes available. Make first Adept for defense; start Warpgate next and add Stalkers. Second Gateway follows Nexus placement, not before. Build Pylons for forecast demand rather than filling the ceiling immediately. Keep army home and let the assigned Probe scout continue. If attacked, prioritize combat production over expansion savings; use Zealots before Core completes. No extra gas or unrelated technology this horizon.",
+      "min_posture_seconds": 20,
+      "objective": "Complete a safe one-gas Gateway expansion, sustain worker growth, and establish early defense against unknown Zerg pressure.",
+      "priority_action": 0,
+      "production_priority": [
+        19,
+        23,
+        21,
+        0,
+        2,
+        34,
+        22,
+        3,
+        1,
+        20
+      ],
+      "reserve_after_workers": 19,
+      "reserve_for_action": 21,
+      "retreat_below_army": 6,
+      "worker_target": 35
+    }
+  },
+  "schema_version": 2,
+  "run_id": "seed_1-31504481",
+  "updated_at_utc": "2026-12-24T09:01:48.985+00:00",
+  "status": "completed",
+  "phase": "finished",
+  "failure": null,
+  "checkpoint_deferrals": 0,
+  "telemetry": {
+    "models": {
+      "jev": {
+        "requests": 45,
+        "responses": 45,
+        "errors": 0,
+        "cancelled": 0,
+        "input_tokens": 140011,
+        "output_tokens": 352,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "responses_with_usage": 45,
+        "priced_responses": 45,
+        "model": "qwen3:8b",
+        "latency_ms": {
+          "count": 45,
+          "p50": 618.005,
+          "p95": 839.188,
+          "p99": 1021.296,
+          "max": 1089.003
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 0,
+        "known_cost_usd": 0.0,
+        "billing": "local_inference"
+      },
+      "astra": {
+        "requests": 2,
+        "responses": 2,
+        "errors": 0,
+        "cancelled": 0,
+        "input_tokens": 20892,
+        "output_tokens": 918,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "responses_with_usage": 2,
+        "priced_responses": 0,
+        "model": "gpt-6-astra",
+        "latency_ms": {
+          "count": 2,
+          "p50": 12566.79,
+          "p95": 13607.431,
+          "p99": 13699.932,
+          "max": 13723.058
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 2,
+        "known_cost_usd": null,
+        "billing": "openai_api_not_priced"
+      }
+    },
+    "events": {
+      "run_start": 1,
+      "environment": 1,
+      "start": 1,
+      "planner_start": 1,
+      "planner_trigger": 4,
+      "planner_request": 2,
+      "request": 45,
+      "action_mask": 45,
+      "heartbeat": 18,
+      "response": 45,
+      "action": 44,
+      "order_lifecycle": 30,
+      "planner_response": 2,
+      "plan_accepted": 2,
+      "priority_order_ready": 13,
+      "action_discarded": 1,
+      "priority_order_acknowledged": 11,
+      "plan_progress": 3,
+      "scout_target_changed": 7,
+      "planner_budget_exhausted": 1,
+      "planner_end": 1,
+      "end": 1,
+      "run_end": 1
+    },
+    "known_cost_usd": 0.0,
+    "cost_complete": false,
+    "total_cost_usd": null,
+    "cost_note": "List-price estimate, not an invoice. Missing/cancelled usage and planner cost are unknown."
+  }
+}

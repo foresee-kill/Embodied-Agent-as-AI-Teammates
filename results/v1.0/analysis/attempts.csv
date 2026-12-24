@@ -1,0 +1,12 @@
+﻿path,stage,seed,status,result,game_seconds,reason,accepted,replay,qwen_requests,qwen_responses,qwen_errors,qwen_cancelled,qwen_input_tokens,qwen_output_tokens,astra_requests,astra_responses,astra_errors,astra_cancelled,astra_input_tokens,astra_output_tokens
+attempts/pilot_1000_connection_01/pilot/seed_1000,pilot,1000,failed,interrupted,200.089,Cannot write to closing transport,4,False,80,80,0,0,287746,625,5,4,0,1,44386,1599
+attempts/pilot_1000_connection_02/pilot/seed_1000,pilot,1000,failed,interrupted,76.205,Cannot write to closing transport,2,False,64,64,0,0,198245,507,2,2,0,0,20950,823
+attempts/smoke_startup_01/smoke/seed_1,smoke,1,failed,interrupted,0.0,Qwen startup failed. See llama.log in the run directory.,0,False,0,0,0,0,0,0,0,0,0,0,0,0
+attempts/smoke_startup_02/smoke/seed_1,smoke,1,failed,interrupted,0.0,Connection already closed.,0,False,0,0,0,0,0,0,0,0,0,0,0,0
+pilot/seed_1000,pilot,1000,completed,Victory,926.25,,23,True,744,743,0,1,2933387,5787,25,25,0,0,297229,10719
+series/seed_1001,series,1001,completed,Defeat,1066.295,,27,True,873,873,0,0,3372488,6778,38,37,1,1,438845,16038
+series/seed_1002,series,1002,completed,Victory,1044.643,,26,True,769,769,0,0,3191513,5988,28,28,0,0,338583,11768
+series/seed_1003,series,1003,completed,Tie,1199.911,,29,True,853,853,0,0,3463714,6657,35,35,1,0,420086,15003
+series/seed_1004,series,1004,completed,Defeat,743.839,,17,True,505,505,0,0,1949300,3953,22,22,1,0,259461,9444
+series/seed_1005,series,1005,completed,Defeat,1194.643,,30,True,824,824,0,0,3326830,6396,38,37,2,1,448620,16473
+smoke/seed_1,smoke,1,completed,Tie,89.911,,2,True,45,45,0,0,140011,352,2,2,0,0,20892,918

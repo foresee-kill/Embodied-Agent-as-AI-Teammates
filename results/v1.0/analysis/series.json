@@ -1,0 +1,11 @@
+{
+  "completed": 5,
+  "scheduled": 10,
+  "wins": 1,
+  "losses": 3,
+  "time_limits": 1,
+  "win_pct": 20.0,
+  "status": "paused",
+  "paused_after": 5,
+  "last_completed_seed": 1005
+}

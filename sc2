@@ -1,0 +1,13 @@
+#!/usr/bin/env -S -u LD_LIBRARY_PATH /bin/bash
+# Load system Bash and Python with their own libraries even from a Conda shell.
+set -eu
+source "$(dirname -- "$0")/env.sh"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+if [[ "${1:-}" == astra ]]; then
+    shift
+    unset OPENAI_API_KEY
+    set -- macro --policy qwen --planner openai --planner-model gpt-6-astra \
+        --planner-effort medium --plan-mode constrained --difficulty VeryHard \
+        --realtime --game-time-limit 90 --max-planner-requests 2 "$@"
+fi
+exec /usr/bin/python3 -B "$SC2_JEV_ROOT/Jev_Star/jev_star.py" "$@"

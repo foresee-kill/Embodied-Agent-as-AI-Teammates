@@ -1,0 +1,8 @@
+﻿stage,seed,result,replay_player1,replay_player2,replay_match,game_version,settings_ok,log_issues,qwen_advanced,astra_advanced,qwen_responses,astra_responses,replay_sc2_duration,replay_apm,qwen_events_match,astra_events_match
+smoke,1,Tie,Undecided,Undecided,True,4.10.0.75689,True,0,45,2,45,2,135,57.0,True,True
+pilot,1000,Victory,Win,Loss,True,4.10.0.75689,True,0,743,25,743,25,1300,355.0,True,True
+series,1001,Defeat,Loss,Win,True,4.10.0.75689,True,0,873,37,873,37,1493,314.0,True,True
+series,1002,Victory,Win,Loss,True,4.10.0.75689,True,0,769,28,769,28,1464,387.0,True,True
+series,1003,Tie,Undecided,Undecided,True,4.10.0.75689,True,0,853,35,853,35,1681,429.0,True,True
+series,1004,Defeat,Loss,Win,True,4.10.0.75689,True,0,505,22,505,22,1042,218.0,True,True
+series,1005,Defeat,Loss,Win,True,4.10.0.75689,True,0,824,37,824,37,1673,293.0,True,True

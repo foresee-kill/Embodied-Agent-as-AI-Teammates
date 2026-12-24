@@ -1,0 +1,425 @@
+{
+  "result": "Defeat",
+  "realtime": true,
+  "game_loop": 26760,
+  "game_seconds": 1194.642857142857,
+  "wall_seconds": 1233.297783956048,
+  "steps": 6686,
+  "steps_while_inflight": 3858,
+  "max_on_step_ms": 374.13052504416555,
+  "economy": {
+    "game_time": "19:54",
+    "worker_supply": 0,
+    "mineral": 0,
+    "gas": 794,
+    "supply_left": 0,
+    "supply_cap": 0,
+    "supply_used": 0,
+    "army_supply": 0,
+    "visible_workers": 0,
+    "pending_workers": 0,
+    "ready_army_supply": 0,
+    "needs_supply": true,
+    "needs_power": false
+  },
+  "api": {
+    "requests": 824,
+    "responses": 824,
+    "input_tokens": 3326830,
+    "output_tokens": 6396
+  },
+  "actions": {
+    "decisions_executed": 799,
+    "orders_submitted": 663,
+    "invalidated_before_execution": 25,
+    "plan_changed_discards": 22
+  },
+  "macro_contract": "macro-v2.2.1",
+  "production_orders_unresolved": [
+    {
+      "request_id": 749,
+      "action_id": 32,
+      "kind": "PHOTONCANNON",
+      "order_type": "production",
+      "producer_tag": 4320133122,
+      "ability_id": 887,
+      "producer_tags": [
+        4320133122
+      ],
+      "target_tag": null,
+      "position": [
+        135.6224718283646,
+        67.5430712064641
+      ],
+      "submitted_at": 1014.8214285714287,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 763,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4374921219,
+      "ability_id": 1413,
+      "producer_tags": [
+        4374921219
+      ],
+      "target_tag": null,
+      "position": [
+        131.30511363020366,
+        61.060820779264894
+      ],
+      "submitted_at": 1035.357142857143,
+      "phase": "started",
+      "unit_tag": 4427612198
+    },
+    {
+      "request_id": 766,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4365746186,
+      "ability_id": 1413,
+      "producer_tags": [
+        4365746186
+      ],
+      "target_tag": null,
+      "position": [
+        131.01561259008312,
+        63.82398458250155
+      ],
+      "submitted_at": 1039.642857142857,
+      "phase": "started",
+      "unit_tag": 4379377717
+    },
+    {
+      "request_id": 769,
+      "action_id": 3,
+      "kind": "STALKER",
+      "order_type": "production",
+      "producer_tag": 4357619713,
+      "ability_id": 1414,
+      "producer_tags": [
+        4357619713
+      ],
+      "target_tag": null,
+      "position": [
+        132.94238507410242,
+        63.66546992346127
+      ],
+      "submitted_at": 1043.75,
+      "phase": "started",
+      "unit_tag": 4337172489
+    },
+    {
+      "request_id": 772,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4383834114,
+      "ability_id": 1413,
+      "producer_tags": [
+        4383834114
+      ],
+      "target_tag": null,
+      "position": [
+        134.97538018242585,
+        66.68715317665148
+      ],
+      "submitted_at": 1048.2142857142858,
+      "phase": "started",
+      "unit_tag": 4320395275
+    },
+    {
+      "request_id": 773,
+      "action_id": 33,
+      "kind": "SHIELDBATTERY",
+      "order_type": "production",
+      "producer_tag": 4404019203,
+      "ability_id": 895,
+      "producer_tags": [
+        4404019203
+      ],
+      "target_tag": null,
+      "position": [
+        156.21011783947822,
+        71.89702333188673
+      ],
+      "submitted_at": 1049.4642857142858,
+      "phase": "started",
+      "unit_tag": 4379377723
+    },
+    {
+      "request_id": 788,
+      "action_id": 3,
+      "kind": "STALKER",
+      "order_type": "production",
+      "producer_tag": 4383834114,
+      "ability_id": 1414,
+      "producer_tags": [
+        4383834114
+      ],
+      "target_tag": null,
+      "position": [
+        160.72255748039433,
+        73.30868915274951
+      ],
+      "submitted_at": 1069.642857142857,
+      "phase": "started",
+      "unit_tag": 4419223632
+    },
+    {
+      "request_id": 794,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4386455562,
+      "ability_id": 1413,
+      "producer_tags": [
+        4386455562
+      ],
+      "target_tag": null,
+      "position": [
+        157.02241315949988,
+        75.29858045528923
+      ],
+      "submitted_at": 1076.9642857142858,
+      "phase": "started",
+      "unit_tag": 4400873536
+    },
+    {
+      "request_id": 797,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4374921219,
+      "ability_id": 1413,
+      "producer_tags": [
+        4374921219
+      ],
+      "target_tag": null,
+      "position": [
+        157.69558343943132,
+        73.04746099415745
+      ],
+      "submitted_at": 1081.607142857143,
+      "phase": "started",
+      "unit_tag": 4391174164
+    },
+    {
+      "request_id": 801,
+      "action_id": 33,
+      "kind": "SHIELDBATTERY",
+      "order_type": "production",
+      "producer_tag": 4349493249,
+      "ability_id": 895,
+      "producer_tags": [
+        4349493249
+      ],
+      "target_tag": null,
+      "position": [
+        155.61070140923243,
+        53.937182968213165
+      ],
+      "submitted_at": 1086.607142857143,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 807,
+      "action_id": 33,
+      "kind": "SHIELDBATTERY",
+      "order_type": "production",
+      "producer_tag": 4350279681,
+      "ability_id": 895,
+      "producer_tags": [
+        4350279681
+      ],
+      "target_tag": null,
+      "position": [
+        157.73749044238548,
+        51.721409490857994
+      ],
+      "submitted_at": 1094.642857142857,
+      "phase": "accepted",
+      "unit_tag": null
+    }
+  ],
+  "latency_median_ms": 869.6418664767407,
+  "latency_max_ms": 1683.0772130051628,
+  "note": "Submitted commands are not proof of completed production. Check heartbeat observations/replay.",
+  "planner": {
+    "backend": "openai_responses",
+    "model": "gpt-6-astra",
+    "plan_mode": "constrained",
+    "army_command_guard": {
+      "enabled": false,
+      "hold_game_seconds": 20.0,
+      "attack_hold_remaining_seconds": 0.0,
+      "reengage_remaining_seconds": 0.0,
+      "blocked_actions": {},
+      "retreat_action_65_exempt": true
+    },
+    "army_command_guard_blocks": {},
+    "stats": {
+      "triggers": 63,
+      "requests": 38,
+      "responses": 37,
+      "input_tokens": 448620,
+      "output_tokens": 16473,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 892,
+      "accepted": 30,
+      "triggers_rebased": 5,
+      "triggers_suppressed": 19,
+      "superseded": 5,
+      "invalid_plans": 2,
+      "errors": 2,
+      "unconsumed_at_shutdown": 1
+    },
+    "steps_while_inflight": 2520,
+    "latency_median_ms": 12063.222593045793,
+    "latency_max_ms": 22182.139892014675,
+    "policy_blocks": {
+      "plan_spending_not_allowed": 11633,
+      "plan_goal_target_reached": 667,
+      "plan_resource_reservation": 748,
+      "plan_hold_army_intent": 2003,
+      "plan_attack_not_ready": 449,
+      "plan_worker_target_reached": 166,
+      "plan_continue_attack": 124,
+      "plan_posture_not_defend": 149,
+      "plan_base_target_reached": 110
+    },
+    "last_plan": {
+      "plan_id": 37,
+      "accepted_game_seconds": 1163.9285714285716,
+      "observation_game_seconds": 1156.7857142857144,
+      "expires_game_seconds": 1343.9285714285716,
+      "goal_counts_at_observation": {
+        "13": 1
+      },
+      "allowed_spending_actions": [
+        13
+      ],
+      "army_posture": "defend",
+      "army_target_id": "home",
+      "attack_min_army": 10,
+      "base_target": 1,
+      "goals": [
+        {
+          "action_id": 13,
+          "target": 1
+        }
+      ],
+      "guidance": "No Nexus, Probes, pending workers, minerals or mineral income remain. Economic recovery and combat production are impossible from the current state. Do not attempt rebuilding, research or unaffordable training, and do not reserve resources. The Observer goal is already satisfied; it authorizes no additional production. Keep defensive posture rather than issue attacks with a noncombat Observer. No surrender action is available in the catalog; wait and reassess only if the state changes.",
+      "min_posture_seconds": 60,
+      "objective": "Recognize the unrecoverable economy and avoid futile spending or combat orders while awaiting game resolution.",
+      "priority_action": null,
+      "production_priority": [
+        13
+      ],
+      "reserve_after_workers": 0,
+      "reserve_for_action": null,
+      "retreat_below_army": 2,
+      "worker_target": 0
+    }
+  },
+  "schema_version": 2,
+  "run_id": "seed_1005-341ee612",
+  "updated_at_utc": "2026-12-24T13:17:58.322+00:00",
+  "status": "completed",
+  "phase": "finished",
+  "failure": null,
+  "checkpoint_deferrals": 0,
+  "telemetry": {
+    "models": {
+      "jev": {
+        "requests": 824,
+        "responses": 824,
+        "errors": 0,
+        "cancelled": 0,
+        "input_tokens": 3326830,
+        "output_tokens": 6396,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "responses_with_usage": 824,
+        "priced_responses": 824,
+        "model": "qwen3:8b",
+        "latency_ms": {
+          "count": 824,
+          "p50": 869.642,
+          "p95": 1278.629,
+          "p99": 1480.631,
+          "max": 1683.077
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 0,
+        "known_cost_usd": 0.0,
+        "billing": "local_inference"
+      },
+      "astra": {
+        "requests": 38,
+        "responses": 37,
+        "errors": 2,
+        "cancelled": 1,
+        "input_tokens": 448620,
+        "output_tokens": 16473,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 892,
+        "responses_with_usage": 37,
+        "priced_responses": 0,
+        "model": "gpt-6-astra",
+        "latency_ms": {
+          "count": 37,
+          "p50": 12063.223,
+          "p95": 16373.408,
+          "p99": 20097.12,
+          "max": 22182.14
+        },
+        "requests_without_usage": 1,
+        "unpriced_requests": 38,
+        "known_cost_usd": null,
+        "billing": "openai_api_not_priced"
+      }
+    },
+    "events": {
+      "run_start": 1,
+      "environment": 1,
+      "start": 1,
+      "planner_start": 1,
+      "planner_trigger": 63,
+      "planner_request": 38,
+      "request": 824,
+      "action_mask": 824,
+      "heartbeat": 239,
+      "response": 824,
+      "action": 799,
+      "order_lifecycle": 763,
+      "planner_response": 37,
+      "plan_accepted": 30,
+      "priority_order_ready": 314,
+      "priority_order_acknowledged": 177,
+      "plan_progress": 39,
+      "scout_target_changed": 80,
+      "priority_order_delayed": 43,
+      "action_discarded": 25,
+      "planner_trigger_cleared": 5,
+      "army_target_changed": 42,
+      "army_intent_changed": 25,
+      "planner_discarded": 5,
+      "engine_action_error": 2,
+      "planner_error": 2,
+      "enemy_location_cleared": 1,
+      "planner_cancelled": 1,
+      "planner_end": 1,
+      "end": 1,
+      "run_end": 1
+    },
+    "known_cost_usd": 0.0,
+    "cost_complete": false,
+    "total_cost_usd": null,
+    "cost_note": "List-price estimate, not an invoice. Missing/cancelled usage and planner cost are unknown."
+  }
+}

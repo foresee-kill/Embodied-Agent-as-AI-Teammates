@@ -1,0 +1,277 @@
+{
+  "result": "Defeat",
+  "realtime": true,
+  "game_loop": 23885,
+  "game_seconds": 1066.294642857143,
+  "wall_seconds": 1100.8166618379764,
+  "steps": 5965,
+  "steps_while_inflight": 3361,
+  "max_on_step_ms": 532.7090480132028,
+  "economy": {
+    "game_time": "17:46",
+    "worker_supply": 0,
+    "mineral": 40,
+    "gas": 1147,
+    "supply_left": 0,
+    "supply_cap": 0,
+    "supply_used": 0,
+    "army_supply": 0,
+    "visible_workers": 0,
+    "pending_workers": 0,
+    "ready_army_supply": 0,
+    "needs_supply": true,
+    "needs_power": false
+  },
+  "api": {
+    "requests": 873,
+    "responses": 873,
+    "input_tokens": 3372488,
+    "output_tokens": 6778
+  },
+  "actions": {
+    "decisions_executed": 850,
+    "orders_submitted": 474,
+    "invalidated_before_execution": 23,
+    "plan_changed_discards": 18
+  },
+  "macro_contract": "macro-v2.2.1",
+  "production_orders_unresolved": [
+    {
+      "request_id": 745,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4363124758,
+      "ability_id": 1413,
+      "producer_tags": [
+        4363124758
+      ],
+      "target_tag": null,
+      "position": [
+        157.65465217695876,
+        71.23303315185305
+      ],
+      "submitted_at": 908.9732142857143,
+      "phase": "started",
+      "unit_tag": 4338483205
+    },
+    {
+      "request_id": 770,
+      "action_id": 1,
+      "kind": "ZEALOT",
+      "order_type": "production",
+      "producer_tag": 4300472325,
+      "ability_id": 1413,
+      "producer_tags": [
+        4300472325
+      ],
+      "target_tag": null,
+      "position": [
+        160.58649738593215,
+        73.19004888030527
+      ],
+      "submitted_at": 936.6517857142858,
+      "phase": "started",
+      "unit_tag": 4301520921
+    },
+    {
+      "request_id": 809,
+      "action_id": 13,
+      "kind": "OBSERVER",
+      "order_type": "production",
+      "producer_tag": 4379639810,
+      "ability_id": 977,
+      "producer_tags": [
+        4379639810
+      ],
+      "target_tag": null,
+      "position": null,
+      "submitted_at": 978.6160714285714,
+      "phase": "accepted",
+      "unit_tag": null
+    }
+  ],
+  "latency_median_ms": 738.8247590279207,
+  "latency_max_ms": 1654.724320047535,
+  "note": "Submitted commands are not proof of completed production. Check heartbeat observations/replay.",
+  "planner": {
+    "backend": "openai_responses",
+    "model": "gpt-6-astra",
+    "plan_mode": "constrained",
+    "army_command_guard": {
+      "enabled": false,
+      "hold_game_seconds": 20.0,
+      "attack_hold_remaining_seconds": 0.0,
+      "reengage_remaining_seconds": 0.0,
+      "blocked_actions": {},
+      "retreat_action_65_exempt": true
+    },
+    "army_command_guard_blocks": {},
+    "stats": {
+      "triggers": 58,
+      "requests": 38,
+      "responses": 37,
+      "input_tokens": 438845,
+      "output_tokens": 16038,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 707,
+      "accepted": 27,
+      "superseded": 9,
+      "triggers_suppressed": 17,
+      "triggers_rebased": 3,
+      "invalid_plans": 1,
+      "errors": 1,
+      "duplicate_failures_suppressed": 12,
+      "unconsumed_at_shutdown": 1
+    },
+    "steps_while_inflight": 2448,
+    "latency_median_ms": 11327.797087025829,
+    "latency_max_ms": 20119.014399009757,
+    "policy_blocks": {
+      "plan_goal_target_reached": 626,
+      "plan_spending_not_allowed": 8521,
+      "plan_resource_reservation": 539,
+      "plan_hold_army_intent": 1192,
+      "plan_attack_not_ready": 738,
+      "plan_continue_attack": 178,
+      "plan_worker_target_reached": 83,
+      "plan_posture_not_defend": 18,
+      "plan_base_target_reached": 48
+    },
+    "last_plan": {
+      "plan_id": 37,
+      "accepted_game_seconds": 1031.1160714285716,
+      "observation_game_seconds": 1023.4375000000001,
+      "expires_game_seconds": 1211.1160714285716,
+      "goal_counts_at_observation": {
+        "21": 0,
+        "0": 1
+      },
+      "allowed_spending_actions": [
+        0,
+        21
+      ],
+      "army_posture": "defend",
+      "army_target_id": null,
+      "attack_min_army": 40,
+      "base_target": 1,
+      "goals": [
+        {
+          "action_id": 21,
+          "target": 1
+        },
+        {
+          "action_id": 0,
+          "target": 16
+        }
+      ],
+      "guidance": "Recovery is currently economically blocked: no Nexus, only 40 minerals, zero mineral income and one Probe. Existing Assimilators cannot receive mineral cargo; gas cannot fund a Nexus. Do not spend on army, upgrades, supply or additional gas, and do not send the last Probe on further scouting runs. A replacement Nexus is conditional on actually obtaining 400 minerals and an available builder; do not repeatedly retry unavailable construction. If recovery becomes possible, rebuild at a verified clear mineral expansion and produce Probes only after mineral capacity is restored. No attack. The supplied state offers no funded route to rebuilding.",
+      "min_posture_seconds": 30,
+      "objective": "Preserve the last Probe and remaining resources; rebuild only if funding becomes available. Current resources cannot restore a Nexus or mineral income.",
+      "priority_action": null,
+      "production_priority": [
+        21,
+        0
+      ],
+      "reserve_after_workers": 0,
+      "reserve_for_action": null,
+      "retreat_below_army": 4,
+      "worker_target": 16
+    }
+  },
+  "schema_version": 2,
+  "run_id": "seed_1001-ff4553ce",
+  "updated_at_utc": "2026-12-24T12:05:33.365+00:00",
+  "status": "completed",
+  "phase": "finished",
+  "failure": null,
+  "checkpoint_deferrals": 0,
+  "telemetry": {
+    "models": {
+      "jev": {
+        "requests": 873,
+        "responses": 873,
+        "errors": 0,
+        "cancelled": 0,
+        "input_tokens": 3372488,
+        "output_tokens": 6778,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "responses_with_usage": 873,
+        "priced_responses": 873,
+        "model": "qwen3:8b",
+        "latency_ms": {
+          "count": 873,
+          "p50": 738.825,
+          "p95": 962.217,
+          "p99": 1079.947,
+          "max": 1654.724
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 0,
+        "known_cost_usd": 0.0,
+        "billing": "local_inference"
+      },
+      "astra": {
+        "requests": 38,
+        "responses": 37,
+        "errors": 1,
+        "cancelled": 1,
+        "input_tokens": 438845,
+        "output_tokens": 16038,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 707,
+        "responses_with_usage": 37,
+        "priced_responses": 0,
+        "model": "gpt-6-astra",
+        "latency_ms": {
+          "count": 37,
+          "p50": 11327.797,
+          "p95": 17750.855,
+          "p99": 19544.683,
+          "max": 20119.014
+        },
+        "requests_without_usage": 1,
+        "unpriced_requests": 38,
+        "known_cost_usd": null,
+        "billing": "openai_api_not_priced"
+      }
+    },
+    "events": {
+      "run_start": 1,
+      "environment": 1,
+      "start": 1,
+      "planner_start": 1,
+      "planner_trigger": 58,
+      "planner_request": 38,
+      "request": 873,
+      "action_mask": 873,
+      "heartbeat": 214,
+      "response": 873,
+      "action": 850,
+      "order_lifecycle": 736,
+      "planner_response": 37,
+      "plan_accepted": 27,
+      "action_discarded": 23,
+      "plan_progress": 40,
+      "priority_order_ready": 293,
+      "priority_order_acknowledged": 157,
+      "scout_target_changed": 86,
+      "army_target_changed": 48,
+      "army_intent_changed": 17,
+      "priority_order_delayed": 41,
+      "planner_discarded": 9,
+      "planner_trigger_cleared": 3,
+      "planner_error": 1,
+      "enemy_location_cleared": 2,
+      "planner_cancelled": 1,
+      "planner_end": 1,
+      "end": 1,
+      "run_end": 1
+    },
+    "known_cost_usd": 0.0,
+    "cost_complete": false,
+    "total_cost_usd": null,
+    "cost_note": "List-price estimate, not an invoice. Missing/cancelled usage and planner cost are unknown."
+  }
+}

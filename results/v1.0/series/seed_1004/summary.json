@@ -1,0 +1,343 @@
+{
+  "result": "Defeat",
+  "realtime": true,
+  "game_loop": 16662,
+  "game_seconds": 743.8392857142858,
+  "wall_seconds": 772.9025719029596,
+  "steps": 4164,
+  "steps_while_inflight": 2311,
+  "max_on_step_ms": 242.90128599386662,
+  "economy": {
+    "game_time": "12:23",
+    "worker_supply": 0,
+    "mineral": 95,
+    "gas": 517,
+    "supply_left": 0,
+    "supply_cap": 0,
+    "supply_used": 0,
+    "army_supply": 0,
+    "visible_workers": 0,
+    "pending_workers": 0,
+    "ready_army_supply": 0,
+    "needs_supply": true,
+    "needs_power": false
+  },
+  "api": {
+    "requests": 505,
+    "responses": 505,
+    "input_tokens": 1949300,
+    "output_tokens": 3953
+  },
+  "actions": {
+    "decisions_executed": 490,
+    "orders_submitted": 232,
+    "invalidated_before_execution": 15,
+    "plan_changed_discards": 14
+  },
+  "macro_contract": "macro-v2.2.1",
+  "production_orders_unresolved": [
+    {
+      "request_id": 405,
+      "action_id": 25,
+      "kind": "TWILIGHTCOUNCIL",
+      "order_type": "production",
+      "producer_tag": 4357095426,
+      "ability_id": 886,
+      "producer_tags": [
+        4357095426
+      ],
+      "target_tag": null,
+      "position": [
+        153.0,
+        73.0
+      ],
+      "submitted_at": 577.1428571428572,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 408,
+      "action_id": 19,
+      "kind": "PYLON",
+      "order_type": "production",
+      "producer_tag": 4357095426,
+      "ability_id": 881,
+      "producer_tags": [
+        4357095426
+      ],
+      "target_tag": null,
+      "position": [
+        154.53451437922078,
+        75.0864746796196
+      ],
+      "submitted_at": 580.8928571428572,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 426,
+      "action_id": 14,
+      "kind": "IMMORTAL",
+      "order_type": "production",
+      "producer_tag": 4348968964,
+      "ability_id": 979,
+      "producer_tags": [
+        4348968964
+      ],
+      "target_tag": null,
+      "position": null,
+      "submitted_at": 605.3571428571429,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 430,
+      "action_id": 3,
+      "kind": "STALKER",
+      "order_type": "production",
+      "producer_tag": 4374134786,
+      "ability_id": 1414,
+      "producer_tags": [
+        4374134786
+      ],
+      "target_tag": null,
+      "position": [
+        160.61212827137197,
+        74.20924151639886
+      ],
+      "submitted_at": 611.4285714285714,
+      "phase": "started",
+      "unit_tag": 4388028422
+    },
+    {
+      "request_id": 450,
+      "action_id": 19,
+      "kind": "PYLON",
+      "order_type": "production",
+      "producer_tag": 4370464769,
+      "ability_id": 881,
+      "producer_tags": [
+        4370464769
+      ],
+      "target_tag": null,
+      "position": [
+        153.5,
+        71.5
+      ],
+      "submitted_at": 640.2678571428572,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 495,
+      "action_id": 4,
+      "kind": "SENTRY",
+      "order_type": "production",
+      "producer_tag": 4391436297,
+      "ability_id": 1418,
+      "producer_tags": [
+        4391436297
+      ],
+      "target_tag": null,
+      "position": [
+        160.05390460170864,
+        37.67611190615907
+      ],
+      "submitted_at": 710.9821428571429,
+      "phase": "started",
+      "unit_tag": 4382261299
+    }
+  ],
+  "latency_median_ms": 789.0866620000452,
+  "latency_max_ms": 1776.4920849585906,
+  "note": "Submitted commands are not proof of completed production. Check heartbeat observations/replay.",
+  "planner": {
+    "backend": "openai_responses",
+    "model": "gpt-6-astra",
+    "plan_mode": "constrained",
+    "army_command_guard": {
+      "enabled": false,
+      "hold_game_seconds": 20.0,
+      "attack_hold_remaining_seconds": 0.0,
+      "reengage_remaining_seconds": 0.0,
+      "blocked_actions": {},
+      "retreat_action_65_exempt": true
+    },
+    "army_command_guard_blocks": {},
+    "stats": {
+      "triggers": 32,
+      "requests": 22,
+      "responses": 22,
+      "input_tokens": 259461,
+      "output_tokens": 9444,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 301,
+      "accepted": 17,
+      "triggers_suppressed": 6,
+      "superseded": 4,
+      "duplicate_failures_suppressed": 1,
+      "triggers_rebased": 1,
+      "invalid_plans": 1,
+      "errors": 1
+    },
+    "steps_while_inflight": 1382,
+    "latency_median_ms": 11169.32345397072,
+    "latency_max_ms": 15933.931121020578,
+    "policy_blocks": {
+      "plan_spending_not_allowed": 3691,
+      "plan_goal_target_reached": 581,
+      "plan_resource_reservation": 720,
+      "plan_hold_army_intent": 819,
+      "plan_base_target_reached": 22,
+      "plan_attack_not_ready": 321,
+      "plan_continue_attack": 4
+    },
+    "last_plan": {
+      "plan_id": 22,
+      "accepted_game_seconds": 712.5892857142858,
+      "observation_game_seconds": 703.3035714285714,
+      "expires_game_seconds": 892.5892857142858,
+      "goal_counts_at_observation": {
+        "21": 0,
+        "0": 2,
+        "3": 0,
+        "19": 9
+      },
+      "allowed_spending_actions": [
+        0,
+        3,
+        19,
+        21
+      ],
+      "army_posture": "defend",
+      "army_target_id": null,
+      "attack_min_army": 30,
+      "base_target": 1,
+      "goals": [
+        {
+          "action_id": 21,
+          "target": 1
+        },
+        {
+          "action_id": 0,
+          "target": 16
+        },
+        {
+          "action_id": 3,
+          "target": 8
+        },
+        {
+          "action_id": 19,
+          "target": 9
+        }
+      ],
+      "guidance": "All Nexuses are lost, leaving two Probes and only 145 minerals. Preserve the remaining minerals for a replacement Nexus; do not spend them on token combat units, upgrades, gas or optional structures. Rebuild only when 400 minerals are actually available and placement is legal. No existing Nexus is required to rebuild, but with no mineral drop-off the reported recent income may not continue: recovery may be impossible without additional funds. After a Nexus completes, prioritize Probes up to available mineral saturation, then Stalkers from surviving powered Warpgates. Existing supply is ample; Pylons are only for essential power repair. Avoid attacking the overwhelming enemy force. Do not assume unscouted expansion sites are safe.",
+      "min_posture_seconds": 30,
+      "objective": "Preserve the surviving economy and reserve for one replacement Nexus if funding becomes possible; avoid wasting the last minerals on an unwinnable fight.",
+      "priority_action": null,
+      "production_priority": [
+        21,
+        0,
+        3,
+        19
+      ],
+      "reserve_after_workers": 0,
+      "reserve_for_action": 21,
+      "retreat_below_army": 10,
+      "worker_target": 16
+    }
+  },
+  "schema_version": 2,
+  "run_id": "seed_1004-9e9d94a6",
+  "updated_at_utc": "2026-12-24T12:57:20.444+00:00",
+  "status": "completed",
+  "phase": "finished",
+  "failure": null,
+  "checkpoint_deferrals": 0,
+  "telemetry": {
+    "models": {
+      "jev": {
+        "requests": 505,
+        "responses": 505,
+        "errors": 0,
+        "cancelled": 0,
+        "input_tokens": 1949300,
+        "output_tokens": 3953,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "responses_with_usage": 505,
+        "priced_responses": 505,
+        "model": "qwen3:8b",
+        "latency_ms": {
+          "count": 505,
+          "p50": 789.087,
+          "p95": 1368.799,
+          "p99": 1591.6,
+          "max": 1776.492
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 0,
+        "known_cost_usd": 0.0,
+        "billing": "local_inference"
+      },
+      "astra": {
+        "requests": 22,
+        "responses": 22,
+        "errors": 1,
+        "cancelled": 0,
+        "input_tokens": 259461,
+        "output_tokens": 9444,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 301,
+        "responses_with_usage": 22,
+        "priced_responses": 0,
+        "model": "gpt-6-astra",
+        "latency_ms": {
+          "count": 22,
+          "p50": 11169.323,
+          "p95": 14212.152,
+          "p99": 15575.023,
+          "max": 15933.931
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 22,
+        "known_cost_usd": null,
+        "billing": "openai_api_not_priced"
+      }
+    },
+    "events": {
+      "run_start": 1,
+      "environment": 1,
+      "start": 1,
+      "planner_start": 1,
+      "planner_trigger": 32,
+      "planner_request": 22,
+      "request": 505,
+      "action_mask": 505,
+      "heartbeat": 149,
+      "response": 505,
+      "action": 490,
+      "order_lifecycle": 349,
+      "planner_response": 22,
+      "plan_accepted": 17,
+      "priority_order_ready": 151,
+      "action_discarded": 15,
+      "priority_order_acknowledged": 103,
+      "plan_progress": 27,
+      "scout_target_changed": 85,
+      "priority_order_delayed": 23,
+      "army_target_changed": 32,
+      "planner_discarded": 4,
+      "army_intent_changed": 12,
+      "planner_trigger_cleared": 1,
+      "planner_error": 1,
+      "planner_end": 1,
+      "end": 1,
+      "run_end": 1
+    },
+    "known_cost_usd": 0.0,
+    "cost_complete": false,
+    "total_cost_usd": null,
+    "cost_note": "List-price estimate, not an invoice. Missing/cancelled usage and planner cost are unknown."
+  }
+}

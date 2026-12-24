@@ -1,0 +1,328 @@
+{
+  "result": "Victory",
+  "realtime": true,
+  "game_loop": 20748,
+  "game_seconds": 926.2500000000001,
+  "wall_seconds": 960.2113386408892,
+  "steps": 5184,
+  "steps_while_inflight": 2829,
+  "max_on_step_ms": 359.0780299855396,
+  "economy": {
+    "game_time": "15:26",
+    "worker_supply": 64,
+    "mineral": 3375,
+    "gas": 1119,
+    "supply_left": 1,
+    "supply_cap": 200,
+    "supply_used": 199,
+    "army_supply": 135,
+    "visible_workers": 62,
+    "pending_workers": 0,
+    "ready_army_supply": 134.0,
+    "needs_supply": false,
+    "needs_power": false
+  },
+  "api": {
+    "requests": 744,
+    "responses": 743,
+    "input_tokens": 2933387,
+    "output_tokens": 5787,
+    "unconsumed_at_shutdown": 1
+  },
+  "actions": {
+    "decisions_executed": 723,
+    "orders_submitted": 718,
+    "invalidated_before_execution": 20,
+    "plan_changed_discards": 16
+  },
+  "macro_contract": "macro-v2.2.1",
+  "production_orders_unresolved": [
+    {
+      "request_id": 700,
+      "action_id": 43,
+      "kind": "CHARGE",
+      "order_type": "research",
+      "producer_tag": 4354473992,
+      "ability_id": 1592,
+      "producer_tags": [
+        4354473992
+      ],
+      "target_tag": null,
+      "position": null,
+      "submitted_at": 879.1071428571429,
+      "phase": "started",
+      "unit_tag": null
+    },
+    {
+      "request_id": 715,
+      "action_id": 45,
+      "kind": "PROTOSSGROUNDWEAPONSLEVEL2",
+      "order_type": "research",
+      "producer_tag": 4432330754,
+      "ability_id": 1063,
+      "producer_tags": [
+        4432330754
+      ],
+      "target_tag": null,
+      "position": null,
+      "submitted_at": 895.7142857142858,
+      "phase": "accepted",
+      "unit_tag": null
+    },
+    {
+      "request_id": 739,
+      "action_id": 24,
+      "kind": "FORGE",
+      "order_type": "production",
+      "producer_tag": 4350541825,
+      "ability_id": 884,
+      "producer_tags": [
+        4350541825
+      ],
+      "target_tag": null,
+      "position": [
+        63.0,
+        95.0
+      ],
+      "submitted_at": 921.4285714285714,
+      "phase": "started",
+      "unit_tag": 4422369299
+    }
+  ],
+  "latency_median_ms": 722.9629890061915,
+  "latency_max_ms": 1173.6626130295917,
+  "note": "Submitted commands are not proof of completed production. Check heartbeat observations/replay.",
+  "planner": {
+    "backend": "openai_responses",
+    "model": "gpt-6-astra",
+    "plan_mode": "constrained",
+    "army_command_guard": {
+      "enabled": false,
+      "hold_game_seconds": 20.0,
+      "attack_hold_remaining_seconds": 0.0,
+      "reengage_remaining_seconds": 0.0,
+      "blocked_actions": {},
+      "retreat_action_65_exempt": true
+    },
+    "army_command_guard_blocks": {},
+    "stats": {
+      "triggers": 40,
+      "requests": 25,
+      "responses": 25,
+      "input_tokens": 297229,
+      "output_tokens": 10719,
+      "cached_input_tokens": 9600,
+      "reasoning_output_tokens": 173,
+      "accepted": 23,
+      "triggers_rebased": 1,
+      "triggers_suppressed": 3,
+      "superseded": 2,
+      "duplicate_failures_suppressed": 2
+    },
+    "steps_while_inflight": 1502,
+    "latency_median_ms": 10608.707828912884,
+    "latency_max_ms": 15413.759724004194,
+    "policy_blocks": {
+      "plan_spending_not_allowed": 8931,
+      "plan_goal_target_reached": 1034,
+      "plan_resource_reservation": 687,
+      "plan_hold_army_intent": 1656,
+      "plan_attack_not_ready": 362,
+      "plan_continue_attack": 312,
+      "plan_posture_not_defend": 303,
+      "plan_base_target_reached": 165,
+      "plan_worker_target_reached": 14
+    },
+    "last_plan": {
+      "plan_id": 25,
+      "accepted_game_seconds": 918.5714285714287,
+      "observation_game_seconds": 906.9642857142858,
+      "expires_game_seconds": 1098.5714285714287,
+      "goal_counts_at_observation": {
+        "0": 64,
+        "1": 9,
+        "3": 29,
+        "13": 1,
+        "14": 7,
+        "16": 5,
+        "22": 7,
+        "24": 1,
+        "46": 0,
+        "47": 0
+      },
+      "allowed_spending_actions": [
+        0,
+        1,
+        3,
+        13,
+        14,
+        16,
+        19,
+        22,
+        24,
+        46,
+        47
+      ],
+      "army_posture": "attack",
+      "army_target_id": null,
+      "attack_min_army": 90,
+      "base_target": 5,
+      "goals": [
+        {
+          "action_id": 0,
+          "target": 64
+        },
+        {
+          "action_id": 1,
+          "target": 24
+        },
+        {
+          "action_id": 3,
+          "target": 40
+        },
+        {
+          "action_id": 13,
+          "target": 1
+        },
+        {
+          "action_id": 14,
+          "target": 9
+        },
+        {
+          "action_id": 16,
+          "target": 5
+        },
+        {
+          "action_id": 22,
+          "target": 10
+        },
+        {
+          "action_id": 24,
+          "target": 2
+        },
+        {
+          "action_id": 46,
+          "target": 1
+        },
+        {
+          "action_id": 47,
+          "target": 1
+        }
+      ],
+      "guidance": "Continue attacking and let automatic targeting search remaining expansions after cleared structures. Do not return to the cleared main or wait for production ceilings. Keep the Observer escort. Replace Colossi and Immortals, retain Stalkers against possible air, and spend surplus minerals on Zealots as supply opens. At 200 supply, extra Pylons cannot provide headroom: build them only for lost supply or power repair. Finish pending Gateway capacity and reach ten total Gateways/Warpgates. Add a second Forge for armor 1; start weapons 3 once weapons 2 completes. Charge and weapons 2 are already underway; Chronoboost upgrades when legal. Keep workers at 64 and redistribute from depleted minerals to fresh bases. Five bases have sufficient remaining minerals; no expansion or new tech branch needed this horizon. Ceilings are replacement limits, not simultaneous requirements. Withdraw below 60 ready combat supply.",
+      "min_posture_seconds": 25,
+      "objective": "Maintain the winning ground offensive, search for surviving Zerg expansions, and convert banked resources into reinforcement capacity and upgrades.",
+      "priority_action": 24,
+      "production_priority": [
+        16,
+        14,
+        3,
+        13,
+        1,
+        24,
+        47,
+        46,
+        22,
+        0
+      ],
+      "reserve_after_workers": 64,
+      "reserve_for_action": null,
+      "retreat_below_army": 60,
+      "worker_target": 64
+    }
+  },
+  "schema_version": 2,
+  "run_id": "seed_1000-9b36810e",
+  "updated_at_utc": "2026-12-24T11:47:09.731+00:00",
+  "status": "completed",
+  "phase": "finished",
+  "failure": null,
+  "checkpoint_deferrals": 0,
+  "telemetry": {
+    "models": {
+      "jev": {
+        "requests": 744,
+        "responses": 743,
+        "errors": 0,
+        "cancelled": 1,
+        "input_tokens": 2933387,
+        "output_tokens": 5787,
+        "cached_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "responses_with_usage": 743,
+        "priced_responses": 743,
+        "model": "qwen3:8b",
+        "latency_ms": {
+          "count": 743,
+          "p50": 722.963,
+          "p95": 945.666,
+          "p99": 1109.392,
+          "max": 1173.663
+        },
+        "requests_without_usage": 1,
+        "unpriced_requests": 1,
+        "known_cost_usd": 0.0,
+        "billing": "local_inference"
+      },
+      "astra": {
+        "requests": 25,
+        "responses": 25,
+        "errors": 0,
+        "cancelled": 0,
+        "input_tokens": 297229,
+        "output_tokens": 10719,
+        "cached_input_tokens": 9600,
+        "reasoning_output_tokens": 173,
+        "responses_with_usage": 25,
+        "priced_responses": 0,
+        "model": "gpt-6-astra",
+        "latency_ms": {
+          "count": 25,
+          "p50": 10608.708,
+          "p95": 13516.954,
+          "p99": 14988.48,
+          "max": 15413.76
+        },
+        "requests_without_usage": 0,
+        "unpriced_requests": 25,
+        "known_cost_usd": null,
+        "billing": "openai_api_not_priced"
+      }
+    },
+    "events": {
+      "run_start": 1,
+      "environment": 1,
+      "start": 1,
+      "planner_start": 1,
+      "planner_trigger": 40,
+      "planner_request": 25,
+      "request": 744,
+      "action_mask": 744,
+      "heartbeat": 186,
+      "response": 743,
+      "action": 723,
+      "order_lifecycle": 609,
+      "planner_response": 25,
+      "plan_accepted": 23,
+      "priority_order_ready": 268,
+      "priority_order_acknowledged": 156,
+      "plan_progress": 30,
+      "scout_target_changed": 76,
+      "action_discarded": 20,
+      "planner_trigger_cleared": 1,
+      "army_target_changed": 41,
+      "army_intent_changed": 20,
+      "priority_order_delayed": 28,
+      "planner_discarded": 2,
+      "enemy_location_cleared": 18,
+      "planner_end": 1,
+      "request_cancelled": 1,
+      "end": 1,
+      "run_end": 1
+    },
+    "known_cost_usd": 0.0,
+    "cost_complete": false,
+    "total_cost_usd": null,
+    "cost_note": "List-price estimate, not an invoice. Missing/cancelled usage and planner cost are unknown."
+  }
+}

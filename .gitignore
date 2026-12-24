@@ -1,0 +1,38 @@
+# Local credentials and machine configuration
+astra_local*.py
+!astra_local.example.py
+config.md
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+*.local
+*.secret
+
+# Installed games, model runtimes, virtual environments and weights
+/StarCraftII/
+/cli/
+/qwen/*
+!/qwen/SHA256SUMS
+*.gguf
+.venvs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runs and raw logs. Versioned exports are under results/.
+jev_runs/
+/experiments/*
+!/experiments/*.py
+/checks/*
+!/checks/simulated_planner.py
+*.log
+*.jsonl
+*.zip
+*.SC2Replay
+!/results/v1.0/**/game.SC2Replay
+*.SC2Map

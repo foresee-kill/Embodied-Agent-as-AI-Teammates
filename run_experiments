@@ -1,0 +1,19 @@
+#!/usr/bin/env -S -u LD_LIBRARY_PATH -u PYTHONPATH /bin/bash
+set -eu
+umask 077
+cd -- "$(dirname -- "$0")"
+if [[ -z "${TMUX:-}" ]]; then
+    exec /usr/bin/tmux new-session -A -s lzj_sc2_experiment -c "$PWD" ./run_experiments
+fi
+printf '%s\n' 'SC2_JEV: verify smoke, resume pilot seed 1000, then seeds 1001-1010.'
+printf '%s\n' 'The following prompt belongs to the server training registry.'
+if /usr/bin/python3 -B /usr/local/bin/trainreg run -- /usr/bin/python3 -Bu experiments/play.py series; then
+    code=0
+else
+    code=$?
+fi
+printf 'Exit code %s. Results: %s/experiments/analysis/\n' "$code" "$PWD"
+if [[ -n "${TMUX:-}" ]] && [[ "$(tmux display-message -p '#S')" == lzj_sc2_experiment ]]; then
+    read -rp 'Press Enter to close this experiment terminal. ' _ || true
+fi
+exit "$code"
